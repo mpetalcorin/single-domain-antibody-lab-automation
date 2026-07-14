@@ -1,9 +1,9 @@
-# Sanofi NANOBODY Lab Automation Studio
+# Single Domain Antibody Lab Automation Studio
 
 ## Run automatically from Terminal
 
 ```bash
-cd ~/Downloads/sanofi_nanobody_lab_automation
+cd ~/Downloads/lab automation data workflow
 chmod +x run_notebook.sh
 ./run_notebook.sh
 ```
@@ -12,7 +12,7 @@ The script creates `.venv`, installs all dependencies, creates output folders, a
 
 ## Files
 
-- `sanofi_nanobody_lab_automation_studio.ipynb`
+- `single_domain_antibody_lab_automation_studio.ipynb`
 - `requirements.txt`
 - `run_notebook.sh`
 
