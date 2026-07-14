@@ -1,0 +1,8 @@
+Parameter,Simulation range or decision anchor,Scientific role,Literature basis
+Excellent assay Z-prime,>= 0.50,Plate quality,"Zhang et al., 1999"
+Common high-quality binding affinity,0.01-10 nM,Lead-like binding,Antibodybody discovery literature
+Broad screening affinity window,0.01-1000 nM,Screening diversity,Antibody discovery literature
+Single-domain thermal stability,45-85 degrees C,Developability,Single-domain antibody developability literature
+Microbial expression yield,1-200 mg/L,Production feasibility,Microbial VHH production literature
+Acceptable automated transfer CV,<= 5% for routine low-volume transfers,Liquid-handler precision,Automated liquid-handler verification literature
+Promising monomer fraction,>= 90%,Aggregation control,Biophysical developability practice
