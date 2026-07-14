@@ -3,7 +3,7 @@
 A reproducible Jupyter-based portfolio project for simulating, analysing, and visualising an integrated single-domain antibody discovery and laboratory automation workflow.
 
 This project demonstrates how molecular biology, protein expression, purification, high-throughput screening, robotic liquid handling, assay quality control, equipment telemetry, scheduling, data integration, and machine-learning-assisted prioritisation can be connected within a single computational workflow.
-
+<img width="1536" height="1024" alt="Single Domain Antibody" src="https://github.com/user-attachments/assets/3959e596-d2ff-43d4-a43f-b0c47b7c01c6" />
 ## Project objectives
 
 The project addresses the following questions:
